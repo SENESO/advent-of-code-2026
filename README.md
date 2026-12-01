@@ -16,7 +16,7 @@ Reads `inputs/day01.txt` (personal puzzle input) and prints both answers.
 
 | Day | Part 1 | Part 2 |
 | --- | --- | --- |
-| 1 | | |
+| 1 | 236505828 | 275757876 |
 | 2 | | |
 | 3 | | |
 | 4 | | |
