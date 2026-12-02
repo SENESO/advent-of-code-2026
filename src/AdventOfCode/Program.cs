@@ -1,8 +1,8 @@
 using AdventOfCode;
 
-if (args.Length != 1 || !int.TryParse(args[0], out var day) || day < 1 || day > 25)
+if (args.Length != 1 || !int.TryParse(args[0], out var day) || day < 1 || day > 12)
 {
-    Console.Error.WriteLine("usage: dotnet run -- <day 1-25>");
+    Console.Error.WriteLine("usage: dotnet run -- <day 1-12>");
     return 1;
 }
 
