@@ -19,7 +19,7 @@ Reads `inputs/day01.txt` (personal puzzle input) and prints both answers.
 | 1 | 236505828 | 275757876 |
 | 2 | 3415 | 5467 |
 | 3 | 327 | 1242 |
-| 4 | | |
+| 4 | 7979 | 1724 |
 | 5 | | |
 | 6 | | |
 | 7 | | |
@@ -36,4 +36,4 @@ Reads `inputs/day01.txt` (personal puzzle input) and prints both answers.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE).
