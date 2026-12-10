@@ -25,7 +25,7 @@ Reads `inputs/day01.txt` (personal puzzle input) and prints both answers.
 | 7 | 17147,16737 | 17124,14708 |
 | 8 | dfkhtpfbdhtpvkpf | kfpvdhtpvkbdhtfp |
 | 9 | 8013614396 | 8745620588 |
-| 10 | | |
+| 10 | 31990333440 | 705196800 |
 | 11 | | |
 | 12 | | |
 
