@@ -27,10 +27,12 @@ Reads `inputs/day01.txt` (personal puzzle input) and prints both answers.
 | 9 | 8013614396 | 8745620588 |
 | 10 | 31990333440 | 705196800 |
 | 11 | 5083369 | 175503000579814 |
-| 12 | | |
+| 12 | 902990780103374 | delivered |
 
 ## Notes
 
+- All twelve days are solved, 24 stars.
+- Day 12's second part is a delivery step with nothing left to compute, so the runner prints `delivered` for it.
 - Puzzle inputs are personal and stay out of git, as adventofcode.com asks; only code and answers are published.
 - Each day's tests encode the worked examples from the puzzle text, so a green run means the solution matches the puzzle's own arithmetic before it ever sees the real input.
 
